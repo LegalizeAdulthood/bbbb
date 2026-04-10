@@ -10,157 +10,9 @@ and task-oriented instructions.
 
 ---
 
-## Bundle -- PDP-1 Interactive Computing
-
-**Emulator:** Open SIMH  
-**Environment:** Paper tape software, Type 30 display  
-
-**Experiments:**
-- Load programs from paper tape
-- Run Spacewar!
-- Modify and reload assembly programs
-
-**Model:** Early interactive, display-first computing
-
----
-
-## Bundle -- PDP-8 Front Panel
-
-**Emulator:** Open SIMH  
-**Environment:** RIM/BIN loaders, FOCAL  
-
-**Experiments:**
-- Toggle in bootstrap
-- Load from paper tape
-
-**Model:** Bare-metal, front-panel interaction
-
----
-
-## Bundle -- PDP-8 OS/8
-
-**Emulator:** Open SIMH  
-**OS:** OS/8  
-
-**Experiments:**
-- Disk-based workflow (RK05)
-- PAL assembly programming
-
-**Model:** Early disk-based minicomputer OS
-
----
-
-## Bundle -- PDP-11 MUMPS
-
-**Emulator:** Open SIMH  
-**Environment:** MUMPS (DSM-11 or equivalent)
-
-**Experiments:**
-- Use globals for persistent storage
-- Write interactive database programs
-
-**Model:** Database-centric computing
-
----
-
-## Bundle -- PDP-11 RT-11
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- MACRO-11 programming
-- Device-oriented I/O
-
-**Model:** Single-user monitor OS
-
----
-
-## Bundle -- PDP-11 RSTS/E
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Multi-user BASIC environment
-- Account and job control
-
-**Model:** Time-sharing minicomputer OS
-
----
-
-## Bundle -- PDP-10 Time-Sharing (TOPS-10 / ITS)
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Job control and scheduling
-- Explore 36-bit architecture
-
-**Model:** Large-scale time-sharing system
-
----
-
-## Bundle -- VAX/VMS
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- DCL command environment
-- Virtual memory behavior
-
-**Model:** Advanced multi-user virtual memory OS
-
----
-
-## Bundle -- Data General Nova (RDOS)
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Accumulator-based programming
-- RDOS command structure
-
-**Model:** Non-DEC minicomputer architecture
-
----
-
-## Bundle -- Data General Eclipse (AOS)
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Multi-user system behavior
-- Compare with RDOS
-
-**Model:** Evolved DG multi-user system
-
----
-
-## Bundle -- HP 2100 / HP 1000 (RTE)
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Real-time scheduling concepts
-- Device-driven I/O
-
-**Model:** Real-time control system
-
----
-
-## Bundle -- Interdata 7/32
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Instruction set exploration
-- Vendor monitor usage
-
-**Model:** Independent minicomputer architecture
-
----
-
 ## Bundle -- IBM 1401
 
+**Introduced:** 1959  
 **Emulator:** Open SIMH  
 
 **Experiments:**
@@ -173,6 +25,7 @@ and task-oriented instructions.
 
 ## Bundle -- IBM 1620
 
+**Introduced:** 1959  
 **Emulator:** Open SIMH  
 
 **Experiments:**
@@ -183,20 +36,9 @@ and task-oriented instructions.
 
 ---
 
-## Bundle -- IBM 1130
-
-**Emulator:** Open SIMH  
-
-**Experiments:**
-- Compile and run FORTRAN programs
-- Disk-based job workflow
-
-**Model:** Small-scale scientific computing
-
----
-
 ## Bundle -- IBM 7090 (IBSYS)
 
+**Introduced:** 1959 (machine), 1963 (IBSYS)  
 **Emulator:** Open SIMH  
 
 **Experiments:**
@@ -207,68 +49,24 @@ and task-oriented instructions.
 
 ---
 
-## Bundle -- IBM System/360 (DOS/360)
+## Bundle -- PDP-1 Interactive Computing
 
-**Emulator:** Hercules  
-
-**Experiments:**
-- Batch job execution
-- Early disk OS structure
-
-**Model:** Transitional mainframe OS
-
----
-
-## Bundle -- IBM System/370 (MVS Turnkey)
-
-**Emulator:** Hercules  
+**Introduced:** 1960  
+**Emulator:** Open SIMH  
+**Environment:** Paper tape software, Type 30 display  
 
 **Experiments:**
-- JCL batch jobs
-- TSO interaction
+- Load programs from paper tape
+- Run Spacewar!
+- Modify and reload assembly programs
 
-**Model:** Enterprise mainframe computing
-
----
-
-## Bundle -- IBM VM/370 (CMS)
-
-**Emulator:** Hercules  
-
-**Experiments:**
-- Virtual machine usage
-- CMS interactive environment
-
-**Model:** Virtualized mainframe system
-
----
-
-## Bundle -- CP/M (8080/Z80)
-
-**Emulator:** Open SIMH (Altair) or MAME  
-
-**Experiments:**
-- BIOS/BDOS interaction
-- Assembly programming
-
-**Model:** Disk-based microcomputer OS
-
----
-
-## Bundle -- MP/M (Multi-user CP/M)
-
-**Emulator:** MAME or Open SIMH  
-
-**Experiments:**
-- Multi-user terminal sessions
-- Memory banking behavior
-
-**Model:** Multi-user microcomputer OS
+**Model:** Early interactive, display-first computing
 
 ---
 
 ## Bundle -- Burroughs B5500 (MCP)
 
+**Introduced:** 1964 (machine), 1964 (MCP)  
 **Emulator:** Open SIMH  
 
 **Experiments:**
@@ -279,8 +77,75 @@ and task-oriented instructions.
 
 ---
 
+## Bundle -- IBM System/360 (DOS/360)
+
+**Introduced:** 1964 (machine), 1966 (DOS/360)  
+**Emulator:** Hercules  
+
+**Experiments:**
+- Batch job execution
+- Early disk OS structure
+
+**Model:** Transitional mainframe OS
+
+---
+
+## Bundle -- PDP-8 Front Panel
+
+**Introduced:** 1965  
+**Emulator:** Open SIMH  
+**Environment:** RIM/BIN loaders, FOCAL  
+
+**Experiments:**
+- Toggle in bootstrap
+- Load from paper tape
+
+**Model:** Bare-metal, front-panel interaction
+
+---
+
+## Bundle -- IBM 1130
+
+**Introduced:** 1965  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Compile and run FORTRAN programs
+- Disk-based job workflow
+
+**Model:** Small-scale scientific computing
+
+---
+
+## Bundle -- PDP-10 Time-Sharing (TOPS-10 / ITS)
+
+**Introduced:** 1966 (machine), 1967 (TOPS-10), 1967 (ITS)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Job control and scheduling
+- Explore 36-bit architecture
+
+**Model:** Large-scale time-sharing system
+
+---
+
+## Bundle -- HP 2100 / HP 1000 (RTE)
+
+**Introduced:** 1966 (HP 2100), 1974 (HP 1000), 1968 (RTE)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Real-time scheduling concepts
+- Device-driven I/O
+
+**Model:** Real-time control system
+
+---
+
 ## Bundle -- Pick / MultiValue (OpenQM)
 
+**Introduced:** 1968 (Pick)  
 **Platform:** Modern system  
 **Software:** OpenQM  
 
@@ -292,8 +157,141 @@ and task-oriented instructions.
 
 ---
 
+## Bundle -- Data General Nova (RDOS)
+
+**Introduced:** 1969 (machine), 1969 (RDOS)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Accumulator-based programming
+- RDOS command structure
+
+**Model:** Non-DEC minicomputer architecture
+
+---
+
+## Bundle -- PDP-11 RT-11
+
+**Introduced:** 1970 (machine), 1970 (RT-11)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- MACRO-11 programming
+- Device-oriented I/O
+
+**Model:** Single-user monitor OS
+
+---
+
+## Bundle -- PDP-11 MUMPS
+
+**Introduced:** 1970 (machine), 1971 (DSM-11)  
+**Emulator:** Open SIMH  
+**Environment:** MUMPS (DSM-11 or equivalent)
+
+**Experiments:**
+- Use globals for persistent storage
+- Write interactive database programs
+
+**Model:** Database-centric computing
+
+---
+
+## Bundle -- PDP-8 OS/8
+
+**Introduced:** 1965 (machine), 1971 (OS/8)  
+**Emulator:** Open SIMH  
+**OS:** OS/8  
+
+**Experiments:**
+- Disk-based workflow (RK05)
+- PAL assembly programming
+
+**Model:** Early disk-based minicomputer OS
+
+---
+
+## Bundle -- PDP-11 RSTS/E
+
+**Introduced:** 1970 (machine), 1972 (RSTS/E)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Multi-user BASIC environment
+- Account and job control
+
+**Model:** Time-sharing minicomputer OS
+
+---
+
+## Bundle -- IBM VM/370 (CMS)
+
+**Introduced:** 1970 (machine), 1972 (VM/370)  
+**Emulator:** Hercules  
+
+**Experiments:**
+- Virtual machine usage
+- CMS interactive environment
+
+**Model:** Virtualized mainframe system
+
+---
+
+## Bundle -- Interdata 7/32
+
+**Introduced:** 1973  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Instruction set exploration
+- Vendor monitor usage
+
+**Model:** Independent minicomputer architecture
+
+---
+
+## Bundle -- Data General Eclipse (AOS)
+
+**Introduced:** 1974 (machine), 1976 (AOS)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- Multi-user system behavior
+- Compare with RDOS
+
+**Model:** Evolved DG multi-user system
+
+---
+
+## Bundle -- IBM System/370 (MVS Turnkey)
+
+**Introduced:** 1970 (machine), 1974 (MVS)  
+**Emulator:** Hercules  
+
+**Experiments:**
+- JCL batch jobs
+- TSO interaction
+
+**Model:** Enterprise mainframe computing
+
+---
+
+## Bundle -- CP/M (8080/Z80)
+
+**Introduced:** 1974 (8080), 1976 (Z80), 1974 (CP/M)  
+**Emulator:** Open SIMH (Altair) or MAME  
+
+**Experiments:**
+- BIOS/BDOS interaction
+- Assembly programming
+
+**Model:** Disk-based microcomputer OS
+
+---
+
 ## Bundle -- Tektronix 4051 / 4052
 
+**Introduced:** 1975 (4051), 1978 (4052)  
 **Emulator:** Browser-based Tek405x emulator  
 
 **Experiments:**
@@ -304,8 +302,35 @@ and task-oriented instructions.
 
 ---
 
+## Bundle -- VAX/VMS
+
+**Introduced:** 1977 (machine), 1977 (VMS)  
+**Emulator:** Open SIMH  
+
+**Experiments:**
+- DCL command environment
+- Virtual memory behavior
+
+**Model:** Advanced multi-user virtual memory OS
+
+---
+
+## Bundle -- MP/M (Multi-user CP/M)
+
+**Introduced:** 1979 (MP/M)  
+**Emulator:** MAME or Open SIMH  
+
+**Experiments:**
+- Multi-user terminal sessions
+- Memory banking behavior
+
+**Model:** Multi-user microcomputer OS
+
+---
+
 ## Bundle -- PERQ Workstation (POS / Accent)
 
+**Introduced:** 1979 (machine), 1979 (POS)  
 **Emulator:** PERQemu  
 
 **Experiments:**
@@ -318,6 +343,7 @@ and task-oriented instructions.
 
 ## Bundle -- Lilith Workstation (Medos-2 / Oberon)
 
+**Introduced:** 1980 (machine), 1980 (Medos-2), 1988 (Oberon)  
 **Emulator:** Lilith emulator  
 
 **Experiments:**
