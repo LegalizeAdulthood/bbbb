@@ -21,6 +21,8 @@ and task-oriented instructions.
 
 **Model:** Card-oriented batch processing
 
+**Issue:** [#16](https://github.com/LegalizeAdulthood/bbbb/issues/16)
+
 ---
 
 ## Bundle -- IBM 1620
@@ -34,6 +36,8 @@ and task-oriented instructions.
 
 **Model:** Small scientific system
 
+**Issue:** [#17](https://github.com/LegalizeAdulthood/bbbb/issues/17)
+
 ---
 
 ## Bundle -- IBM 7090 (IBSYS)
@@ -46,6 +50,8 @@ and task-oriented instructions.
 - Tape-based batch processing
 
 **Model:** Large-scale scientific batch system
+
+**Issue:** [#11](https://github.com/LegalizeAdulthood/bbbb/issues/11)
 
 ---
 
@@ -62,6 +68,8 @@ and task-oriented instructions.
 
 **Model:** Early interactive, display-first computing
 
+**Issue:** [PiDP-1 #14](https://github.com/LegalizeAdulthood/bbbb/issues/14)
+
 ---
 
 ## Bundle -- Burroughs B5500 (MCP)
@@ -74,6 +82,8 @@ and task-oriented instructions.
 - ALGOL-oriented workflow
 
 **Model:** Stack machine, language-driven architecture
+
+**Issue:** [#5](https://github.com/LegalizeAdulthood/bbbb/issues/5)
 
 ---
 
@@ -101,6 +111,8 @@ and task-oriented instructions.
 - Load from paper tape
 
 **Model:** Bare-metal, front-panel interaction
+
+**Issue:** [PiDP-8 #13](https://github.com/LegalizeAdulthood/bbbb/issues/13)
 
 ---
 
@@ -181,6 +193,8 @@ and task-oriented instructions.
 
 **Model:** Single-user monitor OS
 
+**Issue:** [#7](https://github.com/LegalizeAdulthood/bbbb/issues/7)
+
 ---
 
 ## Bundle -- PDP-11 MUMPS
@@ -194,6 +208,8 @@ and task-oriented instructions.
 - Write interactive database programs
 
 **Model:** Database-centric computing
+
+**Issue:** [#1](https://github.com/LegalizeAdulthood/bbbb/issues/1)
 
 ---
 
@@ -209,6 +225,8 @@ and task-oriented instructions.
 
 **Model:** Early disk-based minicomputer OS
 
+**Issue:** [PiDP-8 #13](https://github.com/LegalizeAdulthood/bbbb/issues/13)
+
 ---
 
 ## Bundle -- PDP-11 RSTS/E
@@ -221,6 +239,8 @@ and task-oriented instructions.
 - Account and job control
 
 **Model:** Time-sharing minicomputer OS
+
+**Issue:** [#8](https://github.com/LegalizeAdulthood/bbbb/issues/8)
 
 ---
 
@@ -299,6 +319,8 @@ and task-oriented instructions.
 - Explore vector storage display
 
 **Model:** Graphics-first ROM BASIC system
+
+**Issue:** [#9](https://github.com/LegalizeAdulthood/bbbb/issues/9)
 
 ---
 
